@@ -21,6 +21,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27d0086a4033aa74c88ec625c4db76e0
+    m_Address: Assets/Moving_Castle_LOD.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 68984db20a03be64299e8db2d48e6e51, type: 2}
   m_SchemaSet:
